@@ -2,7 +2,7 @@
 name: carousel
 description: Design and write Instagram carousels and LinkedIn document posts that look made by a designer with taste, not by AI. Takes a topic, a rough note, a link or a draft, researches real sourced material when needed, writes the slides, renders 1080x1350 PNGs plus a PDF, caption and alt text, and checks its own work. Use this whenever someone wants a carousel, slides for Instagram or LinkedIn, a swipe post, a "post with multiple images", an educational or explainer post, a content series, or says they want to post more or up their content game, even if they never say "carousel".
 license: MIT (code and docs). Bundled fonts are under the SIL Open Font License; see assets/fonts.
-compatibility: Works in Claude Code and claude.ai (needs code execution). Rendering PNGs in place needs a Chrome or Chromium binary; without one the skill hands over a self-contained HTML file that exports the PNGs in the browser. Research needs web search; without it the skill works from the user's own material.
+compatibility: Works in Claude Code, Codex, Copilot, Cursor, Gemini, and any agent that reads skills, plus claude.ai (needs code execution). Rendering PNGs in place needs a Chrome or Chromium binary; without one the skill hands over a self-contained HTML file that exports the PNGs in the browser. Research needs web search; without it the skill works from the user's own material.
 metadata:
   author: Samuel Urah Yahaya
   homepage: https://samuelyahaya.com/skills
@@ -22,6 +22,9 @@ Read only what the current step needs.
 | File | Read it when |
 |---|---|
 | `references/onboarding.md` | No brand kit exists yet (first run), or they want to change their look |
+| `assets/styles/looks.png` | Showing the six looks during the questionnaire (show it, don't read it) |
+| `assets/styles/<slug>/style.md` | Designing in a look: the brand kit's base look, or the one picked or chosen this run |
+| `references/taste.md` | Designing any carousel: what makes slides read as designed, line-break and colour fixes |
 | `references/structure.md` | Planning any carousel: archetypes, cover, slide 2, last slide, caption, alt text |
 | `references/research.md` | They gave a topic but no material, or ask you to find facts or angles |
 | `references/writing.md` | Writing or editing any slide copy or caption |
@@ -40,7 +43,9 @@ Look for the person's brand kit before anything else:
 2. `~/.carousel/brand.md` (their default)
 3. In claude.ai: a `carousel-brand.md` in the project's knowledge or among the uploaded files
 
-If none exists, this is their first run: follow `references/onboarding.md`. It opens with a two-line introduction and then asks a handful of questions in a single message. If they would rather skip it, go ahead neutral and offer the brand kit again at the end. Installing the skill never starts onboarding by itself; it begins the first time they ask for a carousel.
+If none exists, this is their first run: follow `references/onboarding.md`. It opens with a two-line introduction and asks four quick questions: what are you making, who is it for, pick a look (1 to 6 from `assets/styles/looks.png`, or "show me yours"), and accent colour and handle. Use your agent's structured question tool if it has one (Claude Code's AskUserQuestion, or similar); otherwise a numbered list in one message. If they say "just make it", pick the look that fits the topic, say which, and offer the brand kit at the end. Installing the skill never starts onboarding by itself; it begins the first time they ask for a carousel.
+
+When a kit exists, read it and then its base look's `assets/styles/<slug>/style.md`.
 
 ### 1. Understand the brief
 
@@ -56,7 +61,9 @@ Using `references/structure.md`, pick the archetype that fits and write the outl
 
 ### 4. Write the slides
 
-Write the copy with `references/writing.md`. Then design: read `references/design-law.md` once, write down the 10 to 15 rules that matter for this carousel as a checklist, and build `slides.html` following `references/authoring.md` with the brand kit's fonts, colours and signature. Make each carousel its own piece inside the brand's world: the same voice and system, never the same layout pasted ten times.
+Write the copy with `references/writing.md`. Then design: read the look's `style.md` and `references/taste.md`, read `references/design-law.md` once, write down the 10 to 15 rules that matter for this carousel as a checklist, and build `slides.html` following `references/authoring.md` with the brand kit's fonts, colours and signature.
+
+**Compose fresh every time.** A look is a grammar (type, palette logic, signature, margins), not a template. Compose each carousel from the look's grammar and the content's structure, choosing from and beyond the compositions its `style.md` lists. Never reuse an example deck's layout or copy. Two carousels in the same look should feel like the same studio, not the same post. The brand kit (accent, fonts, Allo roundness, logo, references) overrides the look's defaults.
 
 Work in a deck folder:
 
@@ -68,7 +75,7 @@ carousels/<short-slug>/
   caption.md      caption, alt text per slide, sources
 ```
 
-In Claude Code, create `carousels/` in the current folder. In claude.ai, work wherever the sandbox lets you write, then copy the finished files to the outputs location the environment provides for downloads.
+In an agent with a working folder (Claude Code, Codex, Copilot, Cursor, Gemini, and any agent that reads skills), create `carousels/` in the current folder. In a chat app with a sandbox (claude.ai and similar), work wherever the sandbox lets you write, then copy the finished files to the outputs location the environment provides for downloads.
 
 ### 5. Render and check
 

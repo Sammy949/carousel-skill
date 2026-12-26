@@ -154,6 +154,10 @@ or cut the labels.
 nearly touch, a unit crushed against its figure. Better: big type needs air. The larger the type,
 the more spacing decides whether it looks composed or squeezed.
 
+**Stray words and lone numbers.** On a slide: a line that ends "...automatic. Not" with "21." alone below it, or a subline whose last word sits on its own line. Better: break lines where the thought breaks ("...automatic. / Not 21."), keep the last two words of a headline together, and drop a subline's size until it fits two lines.
+
+**Condensed caps set solid.** On a slide: stacked uppercase in a condensed face at line-height 0.86, the lines nearly touching. Better: around 0.98. Condensed caps need more leading than you'd think.
+
 **The multi-line headline with a dangling accent word.** On a slide: a headline wrapping into three
 or four short rows, with the one coloured or italic word stranded alone on the last line. Better:
 one or two lines, composed. If a word is emphasised, keep it inside the line it belongs to. Rewrite
@@ -202,6 +206,8 @@ pile of swatches.
 swipe hits a wall. Better: adjacent slides share or hand off their tone, so the set moves as one
 surface. Save a hard colour break for the one place it means something, such as the reveal or the
 closing slide.
+
+**Text on warm reds.** On a slide: black text on terracotta or tomato, muddy and heavy. Better: white text, with the red deepened until white passes 4.5:1 (`#C8432B` with white is 4.9:1). Measure bright oranges: they usually carry black.
 
 **Contrast.** On a slide: mid-grey text on a mid-grey fill, a pale tint of the accent on the accent.
 Better: a real value gap, measured (numbers in section 10). When in doubt, push it further.
@@ -439,6 +445,10 @@ Walk this against the rendered PNGs. Fix, re-render, and walk it again for any s
 - [ ] Elements crossing a slide seam line up, and no text is cut by the seam.
 - [ ] Fonts are the bundled set or the user's brand fonts, they rendered, and one family leads.
 - [ ] Headlines are one or two lines, with no stranded accent word.
+- [ ] No stray words: no single word or lone number alone on a line, in headlines, sublines or captions. Lines break on purpose.
+- [ ] Any subline sits on two lines at most; if it ran to three, its size came down or words came out.
+- [ ] Condensed display caps (Antonio) stacked on several lines have leading around 0.98, and the lines don't touch.
+- [ ] Giant words and numerals have their tracking tuned per word; no letters collide (checked zoomed in).
 - [ ] No gradient text, no serif-italic accent word as the whole personality.
 - [ ] Palette is chosen: not purple or blue-to-purple, cream plus amber, slop gray, blue-charcoal or candy pastel by default.
 - [ ] One disciplined palette across all slides; accents are tonal, not one loud swatch everywhere.
@@ -450,6 +460,7 @@ Walk this against the rendered PNGs. Fix, re-render, and walk it again for any s
 - [ ] No hairline-bordered boxes, decorative rules or default shadows.
 - [ ] Body text at least 40px, headlines at least 80px, nothing under 28px.
 - [ ] Body contrast at least 4.5:1, large text at least 3:1, including over photos.
+- [ ] Text on warm reds (terracotta, tomato, brick, signal red) is white, and the red is deep enough for white to pass 4.5:1.
 - [ ] Nothing important within 60px of an edge; the cover survives the centred 1012px grid crop.
 - [ ] No text clipped, jammed against an edge or touching another element (checked zoomed in).
 - [ ] Anything meant to be centred is centred, and comparison columns line up row for row.
@@ -457,3 +468,4 @@ Walk this against the rendered PNGs. Fix, re-render, and walk it again for any s
 - [ ] Every number has a source or is the creator's own; no invented quotes, logos or testimonials.
 - [ ] No em dashes in slide copy.
 - [ ] One signature is clear, and the set looks like it belongs to this creator and no one else.
+- [ ] The layouts were composed for this carousel from the look's grammar, not copied from an example deck or a previous post.

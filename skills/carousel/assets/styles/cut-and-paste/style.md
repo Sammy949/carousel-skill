@@ -2,7 +2,7 @@
 
 A zine or sketchbook: warm, human, a little irreverent. Cut paper, tape and stickers on a paper ground, everything slightly off-square.
 
-Example: `example/slides.html`. Previews: `preview-cover.png`, `preview-inside.png`.
+Example: `example/slides.html` shows the grammar on one topic; never reuse its layouts or copy as-is. Previews: `preview-cover.png`, `preview-inside.png`.
 
 ## Type
 
@@ -29,14 +29,29 @@ Example: `example/slides.html`. Previews: `preview-cover.png`, `preview-inside.p
 
 Physical craft: cut paper, tape and a round sticker that answers the headline ("more like 66"). A sentence can split across slides so the swipe does the pacing.
 
-## Templates
+## Fixed and free
 
-- **Cover**: the claim on rotated blue paper, taped; a red sticker with the twist; a hand note pointing on.
-- **Statement**: a taped panel with the setup, a second paper with the punchline.
-- **Number**: two stickers of different sizes and colours, each with a loose note saying what it counts.
-- **List / steps**: one comic panel per step, two per slide, or sticky-note squares in a loose grid.
-- **Quote**: the quote on a panel, the name on a strip of tape-held paper.
-- **Closing**: the payoff on paper, a note with the action, the handle on a sticker.
+- **Fixed for this look:** paper ground, Besley 800 headlines on cut paper, round Allo notes, tape and stickers, small rotations, two flat ink colours.
+- **Changes every carousel:** the arrangement on every slide, which pieces (panels, stickers, strips, notes) carry which beat, rotation angles, where the tape lands, how the sentence splits across slides.
+- **The brand kit always wins.** Their accent, fonts, Allo roundness, logo and references override this look's defaults. The look is the starting grammar, not the finished design.
+
+## Compositions
+
+Compose each slide from the content; never copy the example's layout. Two carousels in this look should feel like the same studio, not the same post.
+
+Cover, pick one or invent from these:
+- The claim on rotated paper, taped, with a sticker answering it and a hand note (the example).
+- A stack of overlapping paper strips, one word per strip, the twist on the last strip.
+- One giant sticker filling most of the slide with the claim, tape across one edge, a short note underneath.
+- A torn-out comic panel with the opening line, a second panel half-visible at the right edge, continuing on slide 2.
+
+Inside:
+- Two comic panels, one beat each, the second in the paper colour.
+- Two stickers of different sizes, each with a loose note.
+- A taped panel with the setup plus a paper strip with the punchline.
+- A sticky-note grid of 3 to 4 short items, each slightly rotated.
+- A single sentence split over strips that continue across the slide edge.
+- Closing: the payoff on paper, the action as a hand note, the handle on a sticker.
 
 ## Best for
 

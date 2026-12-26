@@ -2,7 +2,7 @@
 
 Loud, clear, confident. One word or one number per slide, as large as the slide allows, against flat colour. The swipe reads like a row of posters.
 
-Example: `example/slides.html`. Previews: `preview-cover.png`, `preview-inside.png`.
+Example: `example/slides.html` shows the grammar on one topic; never reuse its layouts or copy as-is. Previews: `preview-cover.png`, `preview-inside.png`.
 
 ## Type
 
@@ -29,14 +29,29 @@ Example: `example/slides.html`. Previews: `preview-cover.png`, `preview-inside.p
 
 One word as large as the slide allows against one flat colour, cropped by the edge. The cover's word ("wait.") should be one beat of the story, not a label.
 
-## Templates
+## Fixed and free
 
-- **Cover**: headline top-left, red field below, a giant lowercase word bleeding off the bottom.
-- **Statement**: giant word top, two-line claim lower down, source in the corner.
-- **Number**: inverted (black) or red ground, giant numeral, foot line with what it counts.
-- **List / steps**: one item per slide, its number as the hero, or a grid of 2 to 4 short items set at 72px on one slide.
-- **Quote**: the quote at 92 to 110px weight 800, attribution in corner metadata.
-- **Closing**: black ground, headline top, red CTA block bottom-left with the action, handle top-right.
+- **Fixed for this look:** one crisp Allo, off-white, black and one signal colour as flat fields, one hero per slide set as large as it fits, corner metadata, 72px margins.
+- **Changes every carousel:** the hero words themselves, which edge crops them, how the colour fields divide each slide, ground rotation order, where the copy sits against the hero.
+- **The brand kit always wins.** Their accent, fonts, Allo roundness, logo and references override this look's defaults. The look is the starting grammar, not the finished design.
+
+## Compositions
+
+Compose each slide from the content; never copy the example's layout. Two carousels in this look should feel like the same studio, not the same post.
+
+Cover, pick one or invent from these:
+- Headline top, a colour field across the lower part with a giant lowercase word cropped by the bottom edge (the example).
+- One word set vertically up the left edge, rotated 90 degrees, cropped top and bottom; the claim set small in the opposite corner.
+- A number filling the whole slide, bleeding off two edges, with the claim in one corner.
+- A split grid: the slide divided into two or four flat colour cells, the claim spread across them one word per cell.
+
+Inside:
+- Giant numeral on a black or colour ground with a two-line foot saying what it counts.
+- Giant word top-left, claim in heavy type lower down.
+- A word broken across lines on purpose ("hab- / its"), filling the frame.
+- Half-and-half field: colour top or left, ground bottom or right, the hero crossing the boundary.
+- A short list on a strict grid: 2 to 4 items at 72px, numbered as large type.
+- Closing: black ground, headline top, a solid CTA block in the signal colour.
 
 ## Best for
 

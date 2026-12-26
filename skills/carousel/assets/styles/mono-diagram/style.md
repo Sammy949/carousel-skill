@@ -2,7 +2,7 @@
 
 A whiteboard in the dark: minimal, intellectual, instantly recognisable. The idea is drawn as geometry and the words stay small and low.
 
-Example: `example/slides.html`. Previews: `preview-cover.png`, `preview-inside.png`.
+Example: `example/slides.html` shows the grammar on one topic; never reuse its layouts or copy as-is. Previews: `preview-cover.png`, `preview-inside.png`.
 
 ## Type
 
@@ -28,14 +28,29 @@ Example: `example/slides.html`. Previews: `preview-cover.png`, `preview-inside.p
 
 The concept drawn as geometry, building up across the swipe, with one lime point per slide.
 
-## Templates
+## Fixed and free
 
-- **Cover**: a figure that poses the question (a jump from the claimed number to a "?"), headline, one line with the accent.
-- **Statement**: one primitive (circle, loop, step line), two-line caption.
-- **Number**: the number placed on the diagram as a lime label, the caption says what it counts.
-- **List / steps**: a staircase or a sequence of nodes, each labelled in 30px mono.
-- **Quote**: the quote as a caption under a single drawn mark; name in the figure label.
-- **Closing**: the full diagram, one action in the caption, handle top-right.
+- **Fixed for this look:** black ground, 3px chalk strokes, one accent point per slide, Martian Mono captions low on the slide, figure labels, vast negative space.
+- **Changes every carousel:** the primitive the idea is drawn with (loop, curve, staircase, nodes, nested boxes, a split line), where the diagram sits, how it builds across slides, where the caption sits.
+- **The brand kit always wins.** Their accent, fonts, Allo roundness, logo and references override this look's defaults. The look is the starting grammar, not the finished design.
+
+## Compositions
+
+Compose each slide from the content; never copy the example's layout. Two carousels in this look should feel like the same studio, not the same post.
+
+Cover, pick one or invent from these:
+- A figure posing the question (an arrow from the claimed number to a "?"), headline under it (the example).
+- One huge primitive (a circle, a single line) bleeding off an edge, with the claim set at 72px in the empty space.
+- The finished diagram shown faint, with one part lit in the accent and the question beneath.
+
+Inside:
+- A loop or cycle with the accent dot on the step being discussed.
+- A curve over an axis with a dashed reference line to the key point.
+- A staircase or sequence of nodes, labelled in small mono.
+- Two diagrams side by side (wrong way, right way) sharing one baseline.
+- Nested shapes (boxes in boxes, circles in circles) for parts of a whole.
+- A diagram that breaks: a gap, a cut line or a missed step marked with an accent ring.
+- Closing: the full diagram with one action in the caption.
 
 ## Best for
 

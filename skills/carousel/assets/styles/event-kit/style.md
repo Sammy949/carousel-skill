@@ -2,7 +2,7 @@
 
 A festival programme: energetic but organised, built for many posts. Tall condensed caps for names, dates and countdowns, one owned shape, a ticket stub.
 
-Example: `example/slides.html`. Previews: `preview-cover.png`, `preview-inside.png`.
+Example: `example/slides.html` shows the grammar on one topic; never reuse its layouts or copy as-is. Previews: `preview-cover.png`, `preview-inside.png`.
 
 ## Type
 
@@ -29,14 +29,29 @@ Example: `example/slides.html`. Previews: `preview-cover.png`, `preview-inside.p
 
 The sun disc plus the ticket stub: one owned shape moving corner to corner, and a programme-style card at the end. If the event has its own mark (a star, a city pill), use that instead of the sun.
 
-## Templates
+## Fixed and free
 
-- **Cover**: sun top-right, name in two stacked lines, pills for when, where, price.
-- **Statement**: two-line caps question and answer, one body line, sun bottom-left.
-- **Number / countdown**: orange ground, giant numeral, ticket card saying what it counts.
-- **List / schedule**: cream ground, caps title, a table of times or days with rules between rows.
-- **Quote / speaker**: the person's real photo with the name set behind them in caps.
-- **Closing**: a caps call to action, ticket card with the details, stub "Admit one".
+- **Fixed for this look:** Antonio caps for names, dates and numbers with Allo details, black and cream with one hot colour, one owned shape, pills for the facts, a ticket-stub card, 72px margins.
+- **Changes every carousel:** which shape the event owns, the corner it bleeds from on each slide, the ground rotation, the hero of each slide (name, date, number, face), how logistics are laid out.
+- **The brand kit always wins.** Their accent, fonts, Allo roundness, logo and references override this look's defaults. The look is the starting grammar, not the finished design.
+
+## Compositions
+
+Compose each slide from the content; never copy the example's layout. Two carousels in this look should feel like the same studio, not the same post.
+
+Cover, pick one or invent from these:
+- Shape bleeding off a corner, name stacked in caps, pills for when, where, price (the example).
+- The date as the hero ("JAN 6") filling the frame, name and place smaller below.
+- A real photo of the venue or a person, the name set huge behind the subject.
+- A programme-style split: the hot colour top half with the name, black bottom half with a short schedule.
+
+Inside:
+- Countdown: giant numeral on the hot colour, ticket card saying what it counts.
+- Schedule: caps title, a table of times or days with rules between rows.
+- Speaker or lineup: names as stacked caps or as pills, real photos only.
+- A rules or FAQ slide: caps question and answer, one body line, the shape bleeding off a new corner.
+- Logistics: a ticket-stub card with date, place, price and how to get in.
+- Closing: a caps call to action and a ticket card.
 
 ## Best for
 

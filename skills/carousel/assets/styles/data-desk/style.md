@@ -2,7 +2,7 @@
 
 A well-made research brief: precise, generous, trustworthy. Every data slide shows one number or one chart, with its source.
 
-Example: `example/slides.html`. Previews: `preview-cover.png`, `preview-inside.png`.
+Example: `example/slides.html` shows the grammar on one topic; never reuse its layouts or copy as-is. Previews: `preview-cover.png`, `preview-inside.png`.
 
 ## Type
 
@@ -30,14 +30,30 @@ Example: `example/slides.html`. Previews: `preview-cover.png`, `preview-inside.p
 
 One data mark travels through the set: the gold curve on the cover becomes the gold dot on the range, the gold dots of the waffle. Numbers are set as display type.
 
-## Templates
+## Fixed and free
 
-- **Cover**: label, a real question as the headline, a simple chart of the finding's shape, source line.
-- **Statement**: label, headline finding, a chart that proves it.
-- **Number**: the giant thin numeral with its unit, comparison boxes, source.
-- **List / steps**: numbered rows separated by 2px rules, numbers in thin gold Allo, 44px text.
-- **Quote**: Besley 72px, the source's real name and role in a label below.
-- **Closing**: "what to do with it" as a short numbered list, handle in the foot.
+- **Fixed for this look:** Besley headlines with thin Allo numerals, one highlight colour for the key data point, label then headline then data then source on every data slide, a source line wherever there is a number.
+- **Changes every carousel:** chart types (pick the form the data needs), which mark travels through the set, the ground (navy or paper), where the big number sits, how slides alternate between chart, number and statement.
+- **The brand kit always wins.** Their accent, fonts, Allo roundness, logo and references override this look's defaults. The look is the starting grammar, not the finished design.
+
+## Compositions
+
+Compose each slide from the content; never copy the example's layout. Two carousels in this look should feel like the same studio, not the same post.
+
+Cover, pick one or invent from these:
+- Label, a real question as the headline, the finding's shape as a simple chart (the example).
+- The headline number at 330px+ filling the top half, the question under it.
+- A dot grid or pictogram filling the slide (one dot per person, per day, per unit), the headline over a calm strip.
+- A before and after pair of figures side by side with the question above them.
+
+Inside:
+- Giant thin numeral with unit and two comparison boxes.
+- A range or timeline bar with the key points labelled directly.
+- A waffle or dot grid where the highlighted share is the point.
+- A small-multiples row: three or four mini charts with one label each.
+- A line or bar chart with one highlighted series and direct labels, no legend.
+- A plain statement slide (Besley headline, no chart) between two dense ones, for rhythm.
+- Closing: "what to do with it" as a short numbered list, or the one number to remember.
 
 ## Best for
 

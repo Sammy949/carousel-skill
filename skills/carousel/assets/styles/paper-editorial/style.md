@@ -2,7 +2,7 @@
 
 A quiet magazine spread: calm, literate, considered. The serif does the talking; space does the rest.
 
-Example: `example/slides.html` (render it to see it). Previews: `preview-cover.png`, `preview-inside.png`.
+Example: `example/slides.html` shows the grammar on one topic; never reuse its layouts or copy as-is. Previews: `preview-cover.png`, `preview-inside.png`.
 
 ## Type
 
@@ -29,14 +29,30 @@ Example: `example/slides.html` (render it to see it). Previews: `preview-cover.p
 
 The italic accent phrase plus the rule: a serif statement with one italic, coloured turn, sitting on a thin rule, with calm metadata above. If the person has photographs, alternate full-bleed photo slides with paper slides and keep the metadata bar on both.
 
-## Templates
+## Fixed and free
 
-- **Cover**: metadata bar, headline bottom-left with the italic turn, rule, one subline (36px, two lines at most).
-- **Statement**: the dark slide. Headline centred vertically, second sentence in italic accent.
-- **Number**: giant italic numeral, one sentence under it, source in the foot.
-- **List / steps**: two or three columns of italic numerals with a short line under each (the "18 / 254" slide), or one numbered point per slide.
-- **Quote**: Literata 72 to 88px roman, the speaker's real name in Allo metadata style below.
-- **Closing**: headline with italic turn, rule, one action line, handle in the metadata bar.
+- **Fixed for this look:** Literata as the voice with Allo metadata, one accent used as an italic turn, the paper-and-ink palette logic, the metadata bar, left alignment, 92 to 96px margins.
+- **Changes every carousel:** where the headline anchors, which slides go dark or full-bleed photo, how the rule is used, the slide rhythm, which device carries the signature (rule, italic numerals, a photo field).
+- **The brand kit always wins.** Their accent, fonts, Allo roundness, logo and references override this look's defaults. The look is the starting grammar, not the finished design.
+
+## Compositions
+
+Compose each slide from the content; never copy the example's layout. Two carousels in this look should feel like the same studio, not the same post.
+
+Cover, pick one or invent from these:
+- Headline anchored bottom-left, rule, one subline below, metadata bar on top (the example).
+- Headline top-left at 140px+, a full-bleed photo or a single toned field filling the lower half, metadata over the field.
+- A single giant italic word or numeral filling the left two thirds, the claim set small and calm beside it at 44px.
+- A two-column magazine opener: headline in the left column, a short standfirst paragraph in the right, rule across the top.
+
+Inside:
+- Giant italic numeral centre-left with one sentence under it.
+- Two or three numerals side by side, a short line under each (a comparison or range).
+- Inverted dark slide carrying a statement with its italic turn.
+- Full-bleed photo with the metadata bar and one line of caption in a paper strip.
+- A pull quote at 72 to 88px roman, the real speaker's name in metadata style.
+- A short numbered list set like a contents page: italic numerals, one line each, rules between.
+- Closing: the payoff headline with its italic turn, rule, one action line.
 
 ## Best for
 

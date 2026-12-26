@@ -30,6 +30,7 @@ Read only what the current step needs.
 | `references/writing.md` | Writing or editing any slide copy or caption |
 | `references/design-law.md` | Designing slides. Read it once per carousel and pull the rules you need into a short checklist |
 | `references/authoring.md` | Writing `slides.html`: the HTML contract, layout patterns, images, continuation across slides |
+| `references/materials.md` | The slides want texture, cut paper, tape, drawn marks, a big icon, or a photo; also where to get openly licensed images and how to credit them |
 | `assets/fonts/README.md` | Choosing type |
 | `scripts/render.mjs` | Rendering and checking (run it, don't read it) |
 

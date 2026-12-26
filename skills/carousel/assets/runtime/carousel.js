@@ -173,7 +173,14 @@
       for (var i = 0; i < stack.length; i++) {
         var s = stack[i]; if (s === el || el.contains(s)) continue;
         if (!slide.contains(s) || s === slide) break;
-        if (s.tagName === "IMG" || s.tagName === "SVG" || s.tagName === "CANVAS" || s.tagName === "VIDEO") { unsure = true; break; }
+        // SVG shapes report lowercase tag names (svg, polygon, path), so test the type.
+        if (s.tagName === "IMG" || s.tagName === "CANVAS" || s.tagName === "VIDEO") { unsure = true; break; }
+        // A filled SVG shape behind text changes its contrast; thin lines and the svg box itself don't.
+        if (typeof SVGElement !== "undefined" && s instanceof SVGElement) {
+          var tag = s.tagName.toLowerCase(), fill = getComputedStyle(s).fill;
+          if (/^(polygon|path|rect|circle|ellipse|image)$/.test(tag) && fill && fill !== "none" && !/rgba\(.*,\s*0\)$/.test(fill)) { unsure = true; break; }
+          continue;
+        }
         if (!s.contains(el)) { var bc = parse(getComputedStyle(s).backgroundColor); if (bc && bc.a > 0) { unsure = true; break; } }
       }
       var base = { r: 255, g: 255, b: 255, a: 1 };

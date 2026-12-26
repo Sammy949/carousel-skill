@@ -3,5 +3,5 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 rm -rf dist && mkdir -p dist
-(cd skills && zip -qr ../dist/carousel.zip carousel -x 'carousel/evals/*' '*.DS_Store')
+(cd skills && zip -qr ../dist/carousel.zip carousel -x 'carousel/evals/*' '*.DS_Store' 'carousel/assets/styles/*/example/out/*' 'carousel/assets/styles/*/example/carousel.html' 'carousel/assets/styles/*/example/lint.json')
 unzip -l dist/carousel.zip | tail -1

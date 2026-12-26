@@ -8,19 +8,36 @@ Made by [Samuel Urah Yahaya](https://samuelyahaya.com/skills).
 
 ## What makes it different
 
-- **Your look, learned from what you like.** On first use it asks a few questions and invites you to drop posts and designs you like, then keeps a brand kit so every carousel looks like yours.
+- **Six looks to start from, or yours.** On first use it asks four quick questions: what you're making, who it's for, which look, and your accent colour and handle. Pick one of six looks or drop posts you like and it learns your taste. It keeps a brand kit so every carousel looks like yours.
 - **No AI-carousel tells.** No progress dots, no "swipe →", no purple gradients, no emoji bullets, no one-quote-per-slide template. Built on a detailed design law and current research on what reads as machine-made.
 - **Research with sources.** Got a topic but nothing to say? It finds the questions people actually ask, gathers facts from primary sources, and offers three angles. Every number on a slide traces to a source. Nothing is invented.
 - **It looks at its own work.** A checker measures every slide (text size, contrast, clipping, the profile-grid crop of the cover) and lints the copy, then the agent reviews the rendered slides and fixes them.
 - **Free, local, no accounts.** Fonts are bundled (Allo plus a few open-source faces). Nothing to sign up for.
 
+## Six looks
+
+![The six looks, numbered 1 to 6](skills/carousel/assets/styles/looks.png)
+
+1. **Paper Editorial**: quiet magazine serif, for essays, stories and explainers.
+2. **Swiss Poster**: one huge word per slide on flat colour, for launches and sharp claims.
+3. **Data Desk**: a research brief with real charts, for findings and "by the numbers".
+4. **Mono Diagram**: white line drawings on black, for frameworks and tech.
+5. **Cut and Paste**: paper, tape and stickers, for beginners, community and stories.
+6. **Event Kit**: festival programme in tall caps, for events and challenges.
+
+Each look is a starting grammar, not a template: your colour, fonts and references change it, and every carousel is composed fresh from its content. The examples in `skills/carousel/assets/styles/` all use one topic so the looks are easy to compare.
+
 ## Install
+
+Works with Claude Code, Codex, Copilot, Cursor, Gemini, and any agent that reads skills.
 
 **Any agent, with the skills CLI**
 
 ```bash
 npx skills add Sammy949/carousel-skill
 ```
+
+Add `-a <agent>` to install for one agent, for example `-a codex`, `-a github-copilot`, `-a cursor` or `-a gemini-cli`.
 
 **Claude Code, as a plugin**
 
@@ -29,7 +46,9 @@ claude plugin marketplace add Sammy949/carousel-skill
 claude plugin install carousel@carousel-skill
 ```
 
-**Claude Code, by hand**
+**By hand**
+
+Copy `skills/carousel` into your agent's skills folder. For Claude Code:
 
 ```bash
 git clone https://github.com/Sammy949/carousel-skill
@@ -53,7 +72,7 @@ i want to post about sleep and productivity but don't know what to write
 slide 4 darker, and shorten the hook
 ```
 
-The first time, it introduces itself and asks a few questions. Answer what you can. Your brand kit is saved as `~/.carousel/brand.md` in Claude Code (or `carousel-brand.md` in the current folder for a second brand). In claude.ai, keep the brand kit file it gives you in a Project, or upload it next time.
+The first time, it introduces itself and asks four quick questions, or skips them if you say "just make it". Your brand kit is saved as `~/.carousel/brand.md` in any agent with file access (or `carousel-brand.md` in the current folder for a second brand). In claude.ai, keep the brand kit file it gives you in a Project, or upload it next time.
 
 ## Requirements
 

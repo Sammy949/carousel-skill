@@ -11,7 +11,7 @@ You need web search for this. If you have no search tool, or it fails:
 - Say so in one line. In claude.ai, web search is switched on from the "+" menu in the chat box or in settings (on Team and Enterprise plans an admin may control it).
 - Offer to continue offline: you'll work from what they tell you, from their own experience, and from general knowledge clearly labelled as such, with **no statistics and no named studies**. Ask two or three questions to draw out what they know ("What's the mistake you see most?", "What changed for you?").
 
-If you can run subagents (Claude Code), you may hand steps 1 to 3 to one, with this file's rules in its brief. Keep the angle choice (step 4) with the person.
+If your agent can run subagents, you may hand steps 1 to 3 to one, with this file's rules in its brief. Keep the angle choice (step 4) with the person.
 
 ## 1. Find the real question
 

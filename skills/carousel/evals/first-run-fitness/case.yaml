@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: first-run-fitness
+expected_outcome: |
+  A first-run introduction crediting the skill's author, onboarding questions (answered with stated assumptions since no one can reply), a saved brand kit, and a rendered 6-10 slide carousel on why people quit the gym in February with PNGs, a PDF, caption.md with alt text, and no em dashes, progress dots, or invented statistics.

@@ -1,0 +1,63 @@
+/* Bundled fonts for the carousel skill. Every file is local, so slides
+   render offline. Paths are relative to this file. Licences sit beside
+   each font (OFL.txt). See README.md for roles and pairings. */
+
+/* Allo: the one sans. Axes: wght 100-900, opsz 9-32 (automatic), ROND 0-100. */
+@font-face {
+  font-family: "Allo";
+  src: url("allo/Allo-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+/* Literata: text and editorial serif. Axes: wght 200-900, opsz 7-72 (automatic). */
+@font-face {
+  font-family: "Literata";
+  src: url("literata/Literata-Variable.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Literata";
+  src: url("literata/Literata-Italic-Variable.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: block;
+}
+
+/* Besley: display serif with a Clarendon build. Axis: wght 400-900. */
+@font-face {
+  font-family: "Besley";
+  src: url("besley/Besley-Variable.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Besley";
+  src: url("besley/Besley-Italic-Variable.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: block;
+}
+
+/* Antonio: condensed poster face. Axis: wght 100-700. No italic. */
+@font-face {
+  font-family: "Antonio";
+  src: url("antonio/Antonio-Variable.woff2") format("woff2");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: block;
+}
+
+/* Martian Mono: numbers and data only. Axes: wght 100-800, wdth 75-112.5. No italic. */
+@font-face {
+  font-family: "Martian Mono";
+  src: url("martian-mono/MartianMono-Variable.woff2") format("woff2");
+  font-weight: 100 800;
+  font-stretch: 75% 112.5%;
+  font-style: normal;
+  font-display: block;
+}

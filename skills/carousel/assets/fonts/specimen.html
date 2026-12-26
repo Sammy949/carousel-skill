@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Carousel fonts specimen</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #f3efe7; color: #1b1a17; padding: 56px 64px; font: 400 18px/1.5 "Allo", monospace; }
+  section { padding: 36px 0 40px; border-top: 1px solid #1b1a1733; }
+  .meta { font: 500 14px/1.4 "Martian Mono", monospace; letter-spacing: .02em; color: #6b665c; margin-bottom: 18px; display: flex; justify-content: space-between; }
+  .ok { color: #2f6b3a; } .bad { color: #b3261e; font-weight: 800; }
+  .row { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: end; }
+  h2 { font-size: 76px; line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  p.body { font-size: 22px; line-height: 1.45; max-width: 34ch; }
+  .rond { display: flex; gap: 56px; margin-top: 22px; font: 900 200px/1 "Allo"; }
+  .rond span small { display: block; font: 500 13px "Martian Mono", monospace; color: #6b665c; margin-top: 8px; }
+  .lit h2 { font-family: "Literata"; font-weight: 500; }
+  .lit p.body { font-family: "Literata"; }
+  .bes h2 { font-family: "Besley"; font-weight: 900; }
+  .bes p.body { font-family: "Besley"; }
+  .ant h2 { font-family: "Antonio"; font-weight: 700; font-size: 120px; text-transform: uppercase; letter-spacing: 0; line-height: .95; }
+  .ant p.body { font-family: "Antonio"; font-weight: 400; font-size: 30px; }
+  .mm .figs { font: 700 64px/1 "Martian Mono"; white-space: nowrap; }
+  .mm p.body { font-family: "Martian Mono"; font-size: 17px; }
+  .allo h2 { font-weight: 800; }
+  .top { font: 600 15px "Martian Mono", monospace; color: #6b665c; margin-bottom: 28px; }
+</style>
+</head>
+<body>
+<div class="top">Bundled fonts. Each row says whether its file loaded; a red line means a fallback.</div>
+
+<section class="allo" data-family="Allo">
+  <div class="meta"><span>Allo, sans, wght 100-900, ROND 0-100</span><span class="status"></span></div>
+  <div class="row">
+    <h2>Most people quit three weeks before it works</h2>
+    <p class="body">I kept a log of every client call for a year. The pattern was boring and it was the whole answer: the ones who stayed past week six got results.</p>
+  </div>
+  <div class="rond">
+    <span style="font-variation-settings:'ROND' 0">Ra<small>ROND 0</small></span>
+    <span style="font-variation-settings:'ROND' 50">Ra<small>ROND 50 (default)</small></span>
+    <span style="font-variation-settings:'ROND' 100">Ra<small>ROND 100</small></span>
+  </div>
+</section>
+
+<section class="lit" data-family="Literata">
+  <div class="meta"><span>Literata, text and editorial serif, wght 200-900, opsz 7-72, italic</span><span class="status"></span></div>
+  <div class="row">
+    <h2>What I wish I’d known <em>before</em> my first hire</h2>
+    <p class="body">Write the job down before you post it. If you can’t say what a good first month looks like, nobody you hire will be able to either.</p>
+  </div>
+</section>
+
+<section class="bes" data-family="Besley">
+  <div class="meta"><span>Besley, display serif, wght 400-900, italic</span><span class="status"></span></div>
+  <div class="row">
+    <h2>Stop pricing by the hour</h2>
+    <p class="body">A logo takes me four hours now and took me forty the first time. <em>Charge for the forty.</em></p>
+  </div>
+</section>
+
+<section class="ant" data-family="Antonio">
+  <div class="meta"><span>Antonio, condensed display, wght 100-700</span><span class="status"></span></div>
+  <div class="row">
+    <h2>5 tools I use every single day</h2>
+    <p class="body">Swipe through. Number four replaced three apps on my phone.</p>
+  </div>
+</section>
+
+<section class="mm" data-family="Martian Mono">
+  <div class="meta"><span>Martian Mono, numbers and data only, wght 100-800, wdth 75-112.5</span><span class="status"></span></div>
+  <div class="row">
+    <div class="figs">$2,847 → 38%</div>
+    <p class="body">03 / 08 · 14 Feb 2027 · 1,204 saves</p>
+  </div>
+</section>
+
+<script>
+  // Mark each section by whether its font file actually loaded.
+  document.fonts.ready.then(() => {
+    document.querySelectorAll('section[data-family]').forEach(s => {
+      const fam = s.dataset.family;
+      const loaded = [...document.fonts].some(f => f.family.replace(/"/g, '') === fam && f.status === 'loaded');
+      const st = s.querySelector('.status');
+      st.textContent = loaded ? 'loaded' : 'NOT LOADED, fallback';
+      st.className = 'status ' + (loaded ? 'ok' : 'bad');
+    });
+  });
+</script>
+</body>
+</html>

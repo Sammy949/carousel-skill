@@ -1,0 +1,15 @@
+{
+  "name": "carousel-skill",
+  "owner": {
+    "name": "Samuel Urah Yahaya",
+    "url": "https://samuelyahaya.com"
+  },
+  "description": "Agent skills by Samuel Urah Yahaya: carousel designs and writes Instagram and LinkedIn carousels with real taste.",
+  "plugins": [
+    {
+      "name": "carousel",
+      "source": "./",
+      "description": "Design and write Instagram and LinkedIn carousels with real taste."
+    }
+  ]
+}

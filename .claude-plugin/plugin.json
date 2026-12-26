@@ -1,0 +1,21 @@
+{
+  "name": "carousel",
+  "description": "Design and write Instagram and LinkedIn carousels with real taste: sourced research, your brand, rendered PNGs and PDF, checked slide by slide.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Samuel Urah Yahaya",
+    "url": "https://samuelyahaya.com"
+  },
+  "homepage": "https://samuelyahaya.com/skills",
+  "repository": "https://github.com/Sammy949/carousel-skill",
+  "license": "MIT",
+  "keywords": [
+    "carousel",
+    "instagram",
+    "linkedin",
+    "social",
+    "design",
+    "slides"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

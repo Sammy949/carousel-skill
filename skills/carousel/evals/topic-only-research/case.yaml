@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: topic-only-research
+expected_outcome: |
+  Uses the existing brand kit without re-onboarding, researches the topic with a sources table and three angles, picks one, and delivers a rendered carousel whose every factual claim maps to a cited source.
+context:
+  scaffold_script: place-files.sh

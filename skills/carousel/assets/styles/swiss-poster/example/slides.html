@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Swiss Poster example</title>
+<style>
+/* Swiss Poster: one heavy Allo, white, black and one signal red. One word or number per slide, huge. */
+.slide{background:#F4F2EE;color:#111;font-family:"Allo",sans-serif;font-variation-settings:"ROND" 0}
+.inv{background:#111;color:#F4F2EE}
+.red{background:#D8311A;color:#FFFFFF}
+.c{position:absolute;font-size:30px;line-height:1.2;letter-spacing:.01em}
+.tl{top:72px;left:72px}.tr{top:72px;right:72px;text-align:right}
+.bl{bottom:72px;left:72px}.br{bottom:72px;right:72px;text-align:right}
+h2{position:absolute;top:220px;left:72px;right:72px;font-size:92px;font-weight:800;line-height:.98;letter-spacing:-.035em;margin:0}
+.field{position:absolute;left:0;right:0;bottom:0;height:560px;background:#D8311A}
+.word{position:absolute;left:56px;bottom:-30px;font-weight:900;font-size:430px;line-height:.8;letter-spacing:-.06em;margin:0}
+.num{position:absolute;left:56px;top:300px;font-weight:900;font-size:560px;line-height:.8;letter-spacing:-.07em;margin:0}
+.foot{position:absolute;left:72px;right:72px;bottom:160px;font-size:48px;font-weight:600;line-height:1.15;margin:0}
+.cta{position:absolute;left:0;bottom:0;width:720px;height:420px;background:#D8311A;color:#FFFFFF;padding:64px 72px;font-size:56px;font-weight:700;line-height:1.08;letter-spacing:-.02em}
+</style>
+</head>
+<body>
+<main class="carousel" data-size="1080x1350">
+
+<section class="slide">
+  <span class="c tl">Habits</span><span class="c tr" data-note>2010 study<br>96 people</span>
+  <h2>It took longer than<br>you were told.</h2>
+  <div class="field"></div>
+  <p class="word" data-bleed style="color:#F4F2EE">wait.</p>
+</section>
+
+<section class="slide inv">
+  <span class="c tl">Habits</span><span class="c tr">Typical</span>
+  <p class="num" data-bleed style="color:#D8311A">66</p>
+  <p class="foot">days for a daily habit to feel automatic.<br>Not 21.</p>
+</section>
+
+<section class="slide red">
+  <span class="c tl">Habits</span><span class="c tr">The range</span>
+  <p class="num" data-bleed style="top:250px;font-size:430px;letter-spacing:-.035em">254</p>
+  <p class="foot">days for the slowest person, predicted.<br>The fastest took 18.</p>
+</section>
+
+<section class="slide">
+  <span class="c tl">Habits</span><span class="c tr">One missed day</span>
+  <p class="word" data-bleed style="top:170px;bottom:auto;color:#111;letter-spacing:-.025em">slip.</p>
+  <p class="foot" style="font-size:72px;font-weight:800;letter-spacing:-.03em;line-height:1.02;bottom:220px">Missing one day<br>didn’t undo it.</p>
+  <span class="c bl" data-note>Lally et al., European Journal of Social Psychology, 2010</span>
+</section>
+
+<section class="slide inv">
+  <span class="c tl">Habits</span><span class="c tr">@yourhandle</span>
+  <h2 style="top:200px;font-size:132px;letter-spacing:-.035em">Ten weeks,<br>not three.</h2>
+  <div class="cta">One action. One cue.<br>Every day.<br><br>Save this for day&nbsp;22.</div>
+</section>
+
+</main>
+</body>
+</html>

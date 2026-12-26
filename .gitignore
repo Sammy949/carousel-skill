@@ -3,3 +3,8 @@ dist/
 *-workspace/
 .DS_Store
 node_modules/
+
+# rendered output of the look examples (preview-*.png are committed separately)
+skills/carousel/assets/styles/*/example/out/
+skills/carousel/assets/styles/*/example/carousel.html
+skills/carousel/assets/styles/*/example/lint.json

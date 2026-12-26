@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Paper Editorial example</title>
+<style>
+/* Paper Editorial: a quiet magazine spread. Literata carries the voice, Allo sets the metadata. */
+.slide{background:#F1ECE2;color:#1F2A24;font-family:"Literata",serif;padding:96px 92px;display:grid;grid-template-rows:auto 1fr auto}
+.meta{display:flex;justify-content:space-between;font-family:"Allo",sans-serif;font-size:30px;letter-spacing:.08em;text-transform:uppercase;color:#5D6660}
+h1,h2{font-weight:400;letter-spacing:-.02em;margin:0}
+h1{font-size:124px;line-height:1.02;align-self:end}
+h2{font-size:104px;line-height:1.04}
+em{color:#A4552F}
+.rule{height:2px;background:#1F2A24;margin-top:64px}
+.sub{font-size:36px;line-height:1.35;margin:44px 0 0}
+p{font-size:44px;line-height:1.35;margin:0}
+.big{font-style:italic;font-size:300px;line-height:1.15;color:#A4552F}
+.src{font-family:"Allo",sans-serif;font-size:28px;line-height:1.35;color:#5D6660}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-self:center}
+.pair .n{font-style:italic;font-size:220px;line-height:1.2;color:#A4552F;margin:0}
+.pair p{font-size:40px;margin-top:24px}
+.photo{background:#1F2A24;color:#F1ECE2}
+.photo .meta,.photo .src{color:#B9BFB9}
+.photo em{color:#E7A27E}
+.photo .rule{background:#F1ECE2}
+</style>
+</head>
+<body>
+<main class="carousel" data-size="1080x1350">
+
+<section class="slide">
+  <div class="meta"><span>Notes on habits</span><span>A 2010 study</span></div>
+  <h1>A habit takes longer than <em>21&nbsp;days.</em></h1>
+  <div><div class="rule"></div><p class="sub">What a 12-week study of 96 people found, and why missing a day didn’t&nbsp;matter.</p></div>
+</section>
+
+<section class="slide">
+  <div class="meta"><span>Notes on habits</span><span>The finding</span></div>
+  <div style="align-self:center"><p class="big">66</p><p style="margin-top:40px;max-width:820px">days, for the typical person, before a daily habit felt automatic. Not 21.</p></div>
+  <p class="src" data-note>Lally et al., European Journal of Social Psychology, 2010</p>
+</section>
+
+<section class="slide">
+  <div class="meta"><span>Notes on habits</span><span>The spread</span></div>
+  <div class="pair">
+    <div><p class="n">18</p><p>days for the quickest person in the&nbsp;study.</p></div>
+    <div><p class="n">254</p><p>days, predicted, for the&nbsp;slowest.</p></div>
+  </div>
+  <p class="src" data-note>The study ran 84 days, so the longest times are projections from each person’s curve.</p>
+</section>
+
+<section class="slide photo">
+  <div class="meta"><span>Notes on habits</span><span>The good news</span></div>
+  <h2 style="align-self:center">Missing one day didn’t undo&nbsp;it.<br><em>People who slipped still got&nbsp;there.</em></h2>
+  <p class="src" data-note>One missed chance had no real effect. Lally et al., 2010.</p>
+</section>
+
+<section class="slide">
+  <div class="meta"><span>Notes on habits</span><span style="text-transform:none;letter-spacing:.02em">@yourhandle</span></div>
+  <h2 style="align-self:end">Give it ten weeks, <em>not&nbsp;three.</em></h2>
+  <div><div class="rule"></div><p class="sub" style="font-size:44px">One action, one cue you already have, every day. Save this for day&nbsp;22.</p></div>
+</section>
+
+</main>
+</body>
+</html>

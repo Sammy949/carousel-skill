@@ -206,7 +206,12 @@
         var r = range.getBoundingClientRect(); if (!r.width || !r.height) continue;
         var size = parseFloat(cs.fontSize);
         var note = !!el.closest("[data-note]"); // small print: sources, footnotes, captions on the slide
-        if (!el.closest("[data-bleed]")) boxes.push({ el: el, rects: Array.prototype.slice.call(range.getClientRects()), label: txt.slice(0, 40) });
+        // Text trimmed to its cap height (text-box: trim-both cap alphabetic) sits in a box tighter than its font's line box;
+        // the range rects still report the untrimmed font box, so stacked trimmed lines would read as overlapping. Use the element's own box.
+        var trimmed = (cs.textBoxTrim || cs.getPropertyValue("text-box-trim") || "none") !== "none" && cs.display === "block";
+        var eb = trimmed && el.getBoundingClientRect();
+        var trects = trimmed ? [{ left: r.left, right: r.right, top: eb.top, bottom: eb.bottom, height: eb.height }] : Array.prototype.slice.call(range.getClientRects());
+        if (!el.closest("[data-bleed]")) boxes.push({ el: el, rects: trects, label: txt.slice(0, 40) });
         var words = (el.innerText || txt).trim().split(/\s+/).filter(Boolean).length;
         res.words += node.parentElement === el ? txt.split(/\s+/).length : 0;
         var label = txt.slice(0, 40);

@@ -1,0 +1,93 @@
+<!doctype html>
+<!-- This example shows the grammar of the look on one topic. Never reuse its layouts or copy as-is: compose fresh from the content. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Situational Awareness example</title>
+<style>
+/* Situational Awareness: a news wire. Real photo on top, a hard fade to black, a block of Antonio caps
+   with every line sized to fill the measure, alternating signal yellow and white, a ruled wordmark at the foot. */
+.slide{background:#0A0A0A;color:#FFFFFF;font-family:"Antonio",sans-serif}
+.photo{position:absolute;left:0;top:0;width:1080px;object-fit:cover}
+.fade{position:absolute;left:0;width:1080px;height:200px;background:linear-gradient(to bottom,rgba(10,10,10,0),#0A0A0A 85%)}
+.foot{position:absolute;left:64px;right:64px;bottom:64px;display:flex;flex-direction:column;gap:34px}
+.block{margin:0;text-transform:uppercase;font-weight:700;line-height:1;letter-spacing:-.005em}
+/* Each line is trimmed to its cap height, so the gap between lines is exactly what the margin says, whatever the sizes. */
+.block span{text-box:trim-both cap alphabetic}
+.block span+span{margin-top:22px}
+.block span{display:block;white-space:nowrap}
+.y{color:#FFD60A}
+.src{margin:14px 0 0;font-family:"Allo",sans-serif;font-size:28px;line-height:1.2;color:#B9B9B4}
+.lock{margin:0;display:flex;align-items:center;gap:22px;font-family:"Allo",sans-serif;font-size:28px;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:#FFFFFF}
+.lock::before,.lock::after{content:"";flex:1;height:3px;background:#FFD60A}
+.lock svg{flex:none}
+.kick{position:absolute;left:64px;top:64px;margin:0;font-family:"Allo",sans-serif;font-size:30px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#0A0A0A;background:#FFD60A;padding:10px 18px 8px}
+.huge{position:absolute;left:52px;top:96px;margin:0;font-weight:700;font-size:720px;line-height:.8;letter-spacing:-.02em;color:#FFD60A}
+</style>
+</head>
+<body>
+<main class="carousel" data-size="1080x1350">
+
+<!-- Cover: the photo's yellow road line runs into the yellow headline line. -->
+<section class="slide">
+  <img class="photo" src="images/road-runner.jpg" alt="" style="height:780px;object-position:50% 40%">
+  <div class="fade" style="top:600px"></div>
+  <div class="foot">
+    <h1 class="block">
+      <span style="font-size:142px">A new habit takes</span>
+      <span class="y" style="font-size:167px">66 days, not 21</span>
+      <span style="font-size:60px">What a 12-week study of 96 people found</span>
+    </h1>
+    <p class="lock" data-note>@yourhandle</p>
+  </div>
+</section>
+
+<!-- Inside: one complete story per slide, readable without the cover. -->
+<section class="slide">
+  <img class="photo" src="images/planner.jpg" alt="" style="height:600px;object-position:50% 30%">
+  <div class="fade" style="top:420px"></div>
+  <div class="foot">
+    <h2 class="block">
+      <span class="y" style="font-size:118px">The fastest got there</span>
+      <span style="font-size:236px">in 18 days.</span>
+      <span class="y" style="font-size:103px">The slowest would need</span>
+      <span style="font-size:143px">254, by the curve</span>
+    </h2>
+    <p class="src" data-note>Days until a daily habit felt automatic. Lally et al., 2010.</p>
+    <p class="lock" data-note>@yourhandle</p>
+  </div>
+</section>
+
+<!-- No photo: the number is the picture. Same block, same foot, so the frame holds. -->
+<section class="slide">
+  <p class="kick" data-note>Missed a day?</p>
+  <p class="huge" data-decor>1</p>
+  <div class="foot">
+    <h2 class="block">
+      <span style="font-size:152px">Missing one day</span>
+      <span class="y" style="font-size:164px">did not undo it</span>
+      <span style="font-size:66px">The curve picked up where it left off</span>
+    </h2>
+    <p class="src" data-note>One missed chance had no real effect on progress. Lally et al., 2010.</p>
+    <p class="lock" data-note>@yourhandle</p>
+  </div>
+</section>
+
+<!-- Closing: an action, set in the same block. The road comes back, cropped to its horizon. -->
+<section class="slide">
+  <img class="photo" src="images/road-runner.jpg" alt="" style="height:560px;object-position:50% 62%">
+  <div class="fade" style="top:380px"></div>
+  <div class="foot">
+    <h2 class="block">
+      <span style="font-size:151px">Pick one action.</span>
+      <span class="y" style="font-size:153px">Tie it to one cue.</span>
+      <span style="font-size:143px">Give it ten weeks.</span>
+      <span class="y" style="font-size:124px">Save this for day 22</span>
+    </h2>
+    <p class="lock" data-note>@yourhandle</p>
+  </div>
+</section>
+
+</main>
+</body>
+</html>

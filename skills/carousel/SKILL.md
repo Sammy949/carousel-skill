@@ -22,7 +22,7 @@ Read only what the current step needs.
 | File | Read it when |
 |---|---|
 | `references/onboarding.md` | No brand kit exists yet (first run), or they want to change their look |
-| `assets/styles/looks.png` | Showing the six looks during the questionnaire (show it, don't read it) |
+| `assets/styles/looks.png` | Showing the seven looks during the questionnaire (show it, don't read it) |
 | `assets/styles/<slug>/style.md` | Designing in a look: the brand kit's base look, or the one picked or chosen this run |
 | `references/taste.md` | Designing any carousel: what makes slides read as designed, line-break and colour fixes |
 | `references/structure.md` | Planning any carousel: archetypes, cover, slide 2, last slide, caption, alt text |
@@ -44,7 +44,7 @@ Look for the person's brand kit before anything else:
 2. `~/.carousel/brand.md` (their default)
 3. In claude.ai: a `carousel-brand.md` in the project's knowledge or among the uploaded files
 
-If none exists, this is their first run: follow `references/onboarding.md`. It opens with a two-line introduction and asks four quick questions: what are you making, who is it for, pick a look (1 to 6 from `assets/styles/looks.png`, or "show me yours"), and accent colour and handle. Use your agent's structured question tool if it has one (Claude Code's AskUserQuestion, or similar); otherwise a numbered list in one message. If they say "just make it", pick the look that fits the topic, say which, and offer the brand kit at the end. Installing the skill never starts onboarding by itself; it begins the first time they ask for a carousel.
+If none exists, this is their first run: follow `references/onboarding.md`. It opens with a two-line introduction and asks four quick questions: what are you making, who is it for, pick a look (1 to 7 from `assets/styles/looks.png`, or "show me yours"), and accent colour and handle. Use your agent's structured question tool if it has one (Claude Code's AskUserQuestion, or similar); otherwise a numbered list in one message. If they say "just make it", pick the look that fits the topic, say which, and offer the brand kit at the end. Installing the skill never starts onboarding by itself; it begins the first time they ask for a carousel.
 
 When a kit exists, read it and then its base look's `assets/styles/<slug>/style.md`.
 

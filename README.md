@@ -8,16 +8,16 @@ Made by [Samuel Urah Yahaya](https://samuelyahaya.com/skills).
 
 ## What makes it different
 
-- **Six looks to start from, or yours.** On first use it asks four quick questions: what you're making, who it's for, which look, and your accent colour and handle. Pick one of six looks or drop posts you like and it learns your taste. It keeps a brand kit so every carousel looks like yours.
+- **Seven looks to start from, or yours.** On first use it asks four quick questions: what you're making, who it's for, which look, and your accent colour and handle. Pick one of seven looks or drop posts you like and it learns your taste. It keeps a brand kit so every carousel looks like yours.
 - **No AI-carousel tells.** No progress dots, no "swipe →", no purple gradients, no emoji bullets, no one-quote-per-slide template. Built on a detailed design law and current research on what reads as machine-made.
 - **Research with sources.** Got a topic but nothing to say? It finds the questions people actually ask, gathers facts from primary sources, and offers three angles. Every number on a slide traces to a source. Nothing is invented.
 - **Made by hand, every time.** Tape, torn paper, drawn marks, grain and big icons from open packs are generated fresh for each carousel, and photos come only from openly licensed sources, credited properly.
 - **It looks at its own work.** A checker measures every slide (text size, contrast, clipping, the profile-grid crop of the cover) and lints the copy, then the agent reviews the rendered slides and fixes them.
 - **Free, local, no accounts.** Fonts are bundled (Allo plus a few open-source faces). Nothing to sign up for.
 
-## Six looks
+## Seven looks
 
-![The six looks, numbered 1 to 6](skills/carousel/assets/styles/looks.png)
+![The seven looks, numbered 1 to 7](skills/carousel/assets/styles/looks.png)
 
 1. **Paper Editorial**: quiet magazine serif, for essays, stories and explainers.
 2. **Swiss Poster**: one huge word per slide on flat colour, for launches and sharp claims.
@@ -25,6 +25,7 @@ Made by [Samuel Urah Yahaya](https://samuelyahaya.com/skills).
 4. **Mono Diagram**: white line drawings on black, for frameworks and tech.
 5. **Cut and Paste**: paper, tape and stickers, for beginners, community and stories.
 6. **Event Kit**: festival programme in tall caps, for events and challenges.
+7. **Situational Awareness**: a news wire, real photo over black with yellow and white caps, for news, roundups and findings.
 
 Each look is a starting grammar, not a template: your colour, fonts and references change it, and every carousel is composed fresh from its content. The examples in `skills/carousel/assets/styles/` all use one topic so the looks are easy to compare.
 

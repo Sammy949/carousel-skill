@@ -81,7 +81,7 @@ Both copies are the same drawing; the second sits exactly W pixels further left 
 - Prefer the person's own photos, screenshots, and products. They are the most convincing thing you can show.
 - Drawn shapes, diagrams and type usually beat stock imagery. Avoid glossy 3D blobs, generic isometric scenes, and rows of small icons matched to keywords as bullets: they are AI tells. One icon drawn huge as the carousel's signature shape is different, and good: see `references/materials.md`.
 - For texture, cut paper, tape, drawn marks, and openly licensed photos (where to find them, which licences to accept, how to credit), follow `references/materials.md`.
-- Don't generate images of real people or fake product screenshots. A clearly illustrative image is fine if the person wants one and you can make it well.
+- Don't generate images of real people or fake product screenshots. A clearly illustrative image is fine if the person wants one: write its prompt and place the result as `references/image-prompts.md` says.
 - Screenshots: crop to what matters, show at a size where the text is readable, and never put a fake browser or app window around them.
 
 ## Logo and handle

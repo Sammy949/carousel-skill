@@ -81,7 +81,7 @@ The person's own photos are always first. Ask for them when the topic is about t
 2. Openverse (`api.openverse.org/v1/images/?q=...&license=cc0,pdm,by`). No key needed, but anonymous use allows only about 10 searches a day, so search once with good terms. Filter to `cc0,pdm,by` only: its "commercial" filter still returns no-derivatives images, and text over a crop is a derivative. Add `by-sa` only if the person is fine sharing the slide under the same licence.
 3. Wikimedia Commons, for places, people in the news, history, science. Read `LicenseShortName` and `Artist` from the file's `imageinfo`; if search answers `cirrussearch-too-busy-error`, wait and retry once.
 4. Unsplash or Pexels only if the person already has their own API key set (`UNSPLASH_ACCESS_KEY`, `PEXELS_API_KEY`). Don't ask people to sign up for one. With Unsplash, call the photo's `download_location` when you use it and credit "Photo by <name> on Unsplash".
-5. No suitable photo: design without one. A big icon, type and colour beat a weak stock photo.
+5. No suitable photo: design without one, or, if the slide needs a scene no library has and the person is happy with a generated image, write the prompt for them (`references/image-prompts.md`). A big icon, type and colour beat a weak stock photo.
 
 **The claude.ai sandbox** can't reach photo sites. Use the person's uploads, icons via `npm pack`, and type. Tell them they can upload a photo if the post needs one.
 
